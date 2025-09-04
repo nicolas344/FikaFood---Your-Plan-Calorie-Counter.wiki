@@ -14,7 +14,7 @@ Vista del administrador: permite gestionar usuarios, supervisar la base de datos
 El principal beneficio de la aplicación es brindar a los usuarios una herramienta sencilla y automatizada para el control de su alimentación, eliminando la necesidad de cálculos manuales y fomentando la adopción de hábitos más saludables mediante planes personalizados y un acompañamiento continuo.
 
 #
-### Entregable
-### Guia de estilo de programación
-### Reglas de programación
+### [Entregable](https://github.com/nicolas344/FikaFood---Your-Plan-Calorie-Counter/wiki/Entregable)
+### [Guia de estilo de programación](https://github.com/nicolas344/FikaFood---Your-Plan-Calorie-Counter/wiki/Guia-de-estilo-de-programaci%C3%B3n)
+### [Reglas de programación](https://github.com/nicolas344/FikaFood---Your-Plan-Calorie-Counter/wiki/Reglas-de-programaci%C3%B3n)
 
