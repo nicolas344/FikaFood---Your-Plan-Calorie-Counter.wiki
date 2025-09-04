@@ -1,0 +1,1 @@
+Espacio para las reglas de programación
