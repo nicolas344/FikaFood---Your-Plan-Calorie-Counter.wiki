@@ -1,5 +1,7 @@
 #  Entregable
 ## 1. Logo del equipo
+<img width="400" height="210" alt="logoequipo" src="https://github.com/user-attachments/assets/d29363df-bc5b-4782-86da-038e49ed1191" />
+
 ## 2. Modelo verbal definido
 FikaFood consiste en el desarrollo de una aplicación web con dos vistas diferentes una que permita a los usuarios finales registrar sus comidas diarias mediante la carga de imágenes mientras realizan seguimiento de su progreso mediante un plan generado, y otra para el administrador, que podrá gestionar usuarios, controlar la base de datos y supervisar el funcionamiento de la plataforma.
 
