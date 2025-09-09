@@ -1,6 +1,3 @@
-# REGLAS DE PROGRAMACIÓN - PROYECTO FIKAFOOD
-
-## Tu Plan de Calorías Personalizado - Guía de Desarrollo
 
 ## 1. Principios Fundamentales de Ingeniería de Software
 
