@@ -1,1 +1,3 @@
-Espacio para los pantallazos
+## Vista de usuario
+## Vista de administrador
+<img width="1429" height="903" alt="image" src="https://github.com/user-attachments/assets/ad07d6bf-f9cd-41f5-8a2b-27c45a62b79b" />
