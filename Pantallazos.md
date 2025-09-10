@@ -1,3 +1,3 @@
 ## Vista de usuario
 ## Vista de administrador
-<img width="1400" height="903" alt="image" src="https://github.com/user-attachments/assets/ad07d6bf-f9cd-41f5-8a2b-27c45a62b79b" />
+<img width="1400" height="703" alt="image" src="https://github.com/user-attachments/assets/ad07d6bf-f9cd-41f5-8a2b-27c45a62b79b" />
