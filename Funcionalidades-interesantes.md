@@ -1,5 +1,7 @@
 ## Chatbot Nutricional
 Permite a los usuarios tener conversaciones con el chatbot acerca de sus objetivos y dudas que tenga con respecto a sus planes alimenticios
+<img width="836" height="648" alt="image" src="https://github.com/user-attachments/assets/9542ef6b-ccc2-4499-942c-dd12f32b53a7" />
+
 ## Análisis nutricional por imágenes
 En el momento en el que el usuario desee conocer la información nutricional de la comida que está ingiriendo, por medio de una foto la aplicación le devolviera un listado con los alimentos que identifica en el plato y también la información nutricional de cada uno de estos.
 <img width="795" height="842" alt="image" src="https://github.com/user-attachments/assets/94d02250-bb23-46cb-b3c3-bce4b603851a" />
