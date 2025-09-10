@@ -25,6 +25,8 @@ Beneficio
 El beneficio principal de la propuesta es ofrecer una plataforma sencilla que facilite el control diario de la alimentación mediante el uso de inteligencia artificial, eliminando la complejidad de calcular calorías y nutrientes de forma manual. Al brindar planes personalizados y un seguimiento continuo del progreso, la aplicación promueve la adopción de hábitos más conscientes y contribuye a alcanzar una vida más equilibrada y saludable.
 
 ## 3. Diagrama de clases
+<img width="1200" height="1338" alt="diagrama de clases fikafood" src="https://github.com/user-attachments/assets/e3209406-d04e-464a-a6f8-3cb3aed452c0" />
+
 ## 4. Diagrama de arquitectura
 <img width="1371" height="1341" alt="Diagrama de Arquitectura drawio (1)" src="https://github.com/user-attachments/assets/c70ceef1-d65a-46c6-b3e2-b28d23459cd5" />
 
