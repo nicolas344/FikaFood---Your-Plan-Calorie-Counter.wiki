@@ -10,5 +10,6 @@ Permite al usuario generar un plan alimenticio por semanas basado en su informac
 
 ## Metas calóricas e hídricas en base a la información del usuario
 Al momento de que el usuario está completando su perfil le permite generar metas atreves del chatbot o poner las metas de forma manual.
+
 <img width="536" height="648" alt="image" src="https://github.com/user-attachments/assets/cb667708-56d8-4e51-8f93-2796f74fd17e" />
 <img width="536" height="648" alt="image" src="https://github.com/user-attachments/assets/cf625b45-e99c-42b3-8cfc-f748150fc51e" />
