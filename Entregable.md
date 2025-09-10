@@ -26,3 +26,5 @@ El beneficio principal de la propuesta es ofrecer una plataforma sencilla que fa
 
 ## 3. Diagrama de clases
 ## 4. Diagrama de arquitectura
+<img width="1371" height="1341" alt="Diagrama de Arquitectura drawio (1)" src="https://github.com/user-attachments/assets/c70ceef1-d65a-46c6-b3e2-b28d23459cd5" />
+
